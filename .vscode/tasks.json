@@ -9,10 +9,11 @@
                 "-g",
                 "${file}",
                 "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "${fileDirname}\\coin\\${fileBasenameNoExtension}.exe",
+                "-fexec-charset=GBK"
             ],
             "options": {
-                "cwd": "D:\\MinGW\\bin"
+                "cwd": "D:\\MinGW\\bin\\"
             },
             "problemMatcher": [
                 "$gcc"
