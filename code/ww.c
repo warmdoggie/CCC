@@ -1,7 +1,8 @@
 #include<stdio.h>
 #include<stdlib.h>
-int main(){
-    print("好吧");
-    return 0;
+int main()
+{
+    printf("hellp\n");
     system("pause");
+    return 0;
 }
