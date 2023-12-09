@@ -2,7 +2,7 @@
 #include<stdlib.h>
 int main()
 {
-    printf("hellp\n");
+    printf("hello\n");
     system("pause");
     return 0;
 }
